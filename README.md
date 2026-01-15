@@ -8,7 +8,7 @@
 
 ## Install
 ```bash
-curl -fsSL https://raw.githubusercontent.com/nosebeggar/synology-prometheus/master/setup.sh | sudo sh
+curl -fsSL https://raw.githubusercontent.com/nosebeggar/synology-prometheus-node-exporter/refs/heads/master/setup.sh | sudo sh
 ```
 
 ## Endpoints 
